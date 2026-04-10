@@ -1,0 +1,103 @@
+body{
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    height: 650px;
+    width: 340px;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 15px;
+    box-shadow: 0 0 20px black;
+}
+
+.c1{
+    height: 300px;
+    width: 300px;
+}
+
+.c2{
+    height: 300px;
+    width: 340px;
+    margin-top: 10px;
+}
+
+.img1{
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.text1{
+    margin: 20px;
+    color: white;
+    font-weight: bolder;
+}
+.text1:hover{
+    color: hsl(178, 100%, 50%);
+}
+
+.text2{
+    color: hsl(215, 51%, 70%);
+    margin: 20px;
+    font-weight: bolder;
+}
+
+.eth{
+    display: flex;
+    align-items: center;
+    gap:2px;
+}
+.img2{
+    float: left;
+    margin: 20px;
+}
+
+.line{
+    border: 1px solid hsl(215, 32%, 27%);
+    margin: 20px;
+}
+
+.text3{
+    margin-right: 3px;
+    color: hsl(178, 100%, 50%);
+}
+.clock{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.img3{
+    float: left;
+    margin: 20px;
+}   
+
+.text4{
+    margin-right: 0;
+    color: hsl(215, 51%, 70%);
+}
+.creator{
+    display: flex;
+    align-items: center;
+    gap: 0px;
+}
+
+.img4{
+    height: 30px;
+    width: 30px;
+    float: left;
+    border: 1px solid white;
+    margin-top: -6px;
+    margin: 20px;
+    border-radius: 50%;
+}
+
+.cr{
+    float: left;
+    margin-right: 0;
+    color: hsl(215, 51%, 70%);
+}
